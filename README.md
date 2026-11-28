@@ -50,6 +50,7 @@ Install出来たら、testプログラムを起動してみてください。<br
 2026/05/17 対応OS：Trixie版13.5(64bit)にて種動作確認しました。<br>
 2026/07/13 対応OS：Bookworm版12.14(64bit)にて動作確認しました。<br>
 2026/09/15 対応OS：Trixie版13.7(64bit)にて動作確認しました。<br>
+2026/11/28 対応OS：Trixie版13.8(64bit)にて動作確認しました。<br>
          
 <h4><<ライセンス>></h4>
 This project is licensed under the MIT License.
